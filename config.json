@@ -1,0 +1,38 @@
+{
+  "size": {
+    "width": 800,
+    "height": 600
+  },
+  "iteration_count": 50000,
+  "output_path": "result-json.png",
+  "threads": 1,
+  "seed": 2.1324512,
+  "functions": [
+    {
+      "name": "swirl",
+      "weight": 1.0
+    },
+    {
+      "name": "horseshoe",
+      "weight": 0.7
+    }
+  ],
+  "affine_params": [
+    {
+      "a": 0.55,
+      "b": 0.0,
+      "c": -0.45,
+      "d": 0.0,
+      "e": 0.55,
+      "f": 0.0
+    },
+    {
+      "a": 0.55,
+      "b": 0.0,
+      "c": 0.45,
+      "d": 0.0,
+      "e": 0.55,
+      "f": 0.0
+    }
+  ]
+}
