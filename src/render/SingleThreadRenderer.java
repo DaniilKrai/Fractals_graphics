@@ -26,7 +26,7 @@ public final class SingleThreadRenderer implements Renderer {
         HistogramBuffer histogram = new HistogramBuffer(config.width(), config.height());
         renderToHistogram(config, functions, baseColors, bounds, histogram);
         if (histogram.totalHits() == 0) {
-            throw new RenderException("Render produced no visible points inside estimated bounds");
+            throw new RenderException("Render produced no visible points inside estimatedd bounds");
         }
         return histogram.toImage();
     }
